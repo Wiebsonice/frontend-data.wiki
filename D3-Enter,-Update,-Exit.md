@@ -59,3 +59,6 @@ D3 herkent als er een waarde minder is, en kan deze zelf weghalen voor je
 // Met .remove haal je de elementen uit de exit selectie weg uit de DOM
 selection.exit().remove();
 ```
+
+# Wat update ik nog allemaal?
+Mijn hele update patern is te lezen op deze pagina: [D3 update patern](https://github.com/Wiebsonice/frontend-data/wiki/D3-Update-pattern)
