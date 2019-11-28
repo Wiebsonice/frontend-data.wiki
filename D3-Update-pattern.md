@@ -172,4 +172,5 @@ function updateYear(activeYear) {
 ```
 
 # Thats it! Mijn update patern
-Als je naar de link gaat kun je nu de visualisatie bekijken.
+Als je naar de link gaat kun je nu de visualisatie bekijken.  
+[visualisatie link](https://wiebsonice.github.io/frontend-data/)
