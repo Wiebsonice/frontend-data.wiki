@@ -107,3 +107,18 @@ Zoals je bij het vorige kopje zag stuurde ik de years door naar de functie `over
 
 ## Tada! 
 Dit geeft mij de data door die ik in mijn chart kan zetten. 
+
+```javascript
+// ...
+150: {...},
+151: {
+        "year": 151
+        "materials": {
+          "hout": "4",
+          "aarde": "16"
+        }
+},
+152: {...},
+153: {...},
+// ...
+```
