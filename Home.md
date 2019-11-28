@@ -9,9 +9,9 @@ De wiki is als volgt ingedeeld. Elke week heb ik een recap geschreven over de we
 
 ### Documentatie
 * [Reshaping data v3](https://github.com/Wiebsonice/frontend-data/wiki/Reshaping-data-v3)
-* [D3 Tooltip](https://github.com/Wiebsonice/frontend-data/wiki/D3-Tooltip)
 * [D3 Enter, Update, Exit](https://github.com/Wiebsonice/frontend-data/wiki/D3-Enter,-Update,-Exit)
 * [D3 Update pattern](https://github.com/Wiebsonice/frontend-data/wiki/D3-Update-pattern)
+* [D3 Tooltip](https://github.com/Wiebsonice/frontend-data/wiki/D3-Tooltip)
 * [D3 Img Fill](https://github.com/Wiebsonice/frontend-data/wiki/D3-Img-Fill)
 * [Reflectie](https://github.com/Wiebsonice/frontend-data/wiki/Reflectie)
 
