@@ -21,26 +21,27 @@ var materialImgArr = [
 			{ material: "brons", url: "https://www.tynker.com/minecraft/api/block?id=57277eeb65e4f220738b456d&w=800&h=800&width=800&height=800"}
 		]
 
-		// Deze functie maakt voor elk materiaal een def met afbeelding
-		function defRhymz(id, url) {
-			defs.append('svg:pattern')
-                            // Hier zet ik de id aan de hand van de parameter "id"
-			    .attr('id', `${id}`)
-			    .attr("width", 55)
-			    .attr("height", 55)
-			    .attr("patternUnits", "userSpaceOnUse")
-			    .append("svg:image")
-                            // Hier assign ik de url van de img aan de href
-			    .attr("xlink:href", `${url}`)
-			    .attr("width", 55)
-			    .attr("height", 55)
-		}
+// Deze functie maakt voor elk materiaal een def met afbeelding
+function defRhymz(id, url) {
+	defs.append('svg:pattern')
+            // Hier zet ik de id aan de hand van de parameter "id"
+	    .attr('id', `${id}`)
+	    .attr("width", 55)
+	    .attr("height", 55)
+	    .attr("patternUnits", "userSpaceOnUse")
+	    .append("svg:image")
+            // Hier assign ik de url van de img aan de href
+	    .attr("xlink:href", `${url}`)
+	    .attr("width", 55)
+	    .attr("height", 55)
+}
 
-		// Deze forEach zorgt dat voor elk object uit de array geloopt word
-                // En een def met id en afbeelding Url gemaakt word.
-		materialImgArr.forEach(material => {
-			defRhymz(material.material, material.url)
-		})
+// Deze forEach zorgt dat voor elk object uit de array geloopt word
+// En een def met id en afbeelding Url gemaakt word.
+	materialImgArr.forEach(material => {
+                // Draai de functie met het huidige object
+		defRhymz(material.material, material.url)
+	})
 ```
 
 
