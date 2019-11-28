@@ -50,3 +50,12 @@ function updateBars(data) {
 
 ## Exit
 Om terug te komen op het stoelen voorbeeld wat de exit voor ons doet is dat op het moment dat er bijvoorbeeld een spreker klaar is, en gasten beslissen om weg te gaan dan haalt D3 de stoelen weg die niet meer gebruikt worden. Ik heb zelf niet een exit patroon maar ga wel een voorbeeld geven van hoe dit in zijn werking gaat.
+  
+  
+D3 herkent als er een waarde minder is, en kan deze zelf weghalen voor je
+
+```javascript
+// .exit is dus een selectie elementen waar de waarde niet meer van bestaat
+// Met .remove haal je de elementen uit de exit selectie weg uit de DOM
+selection.exit().remove();
+```
