@@ -1,9 +1,9 @@
 Een van de meest krachtige functies van D3 zijn de `Update`,`Enter` & `exit` functies. Maar hoe werken deze en welke heb ik toegepast? het is best simpel om een statische visualisatie te maken in D3, maar wat gebeurt er als er nieuwe datain komt, of data weg gaat? Dat word opgelost met de update enter en exit.
 
 ## index
-* [Enter()]()
-* [Update]()
-* [Exit]()
+* [.Enter()](https://github.com/Wiebsonice/frontend-data/wiki/D3-Enter,-Update,-Exit#enter)
+* [.Update?](https://github.com/Wiebsonice/frontend-data/wiki/D3-Enter,-Update,-Exit#enter)
+* [.Exit()](https://github.com/Wiebsonice/frontend-data/wiki/D3-Enter,-Update,-Exit#enter)
 
 ## .Enter()
 Denk aan de enter selectie als een kamer met een bepaald aantal stoelen (de stoelen zijn de DOM elementen). En een aantal gasten (dit is onze data). Elke gast zit op een stoel omdat we de data gejoind hebben met de dom elementen. Maar wat is die `Enter` functie nou? Je kan het zien als een wachtkamer voor gasten. Ze zijn de kamer ingekomen maar hebben nog geen stoel. Iemmand moet dus nieuwe stoelen gaan halen, dat doet d3 dus voor ons. De `enter()` zorgt er dus voor dat alleen de gasten in de wachtkamer een stoel krijgen.  
