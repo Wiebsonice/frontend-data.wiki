@@ -3,6 +3,36 @@ Omdat mijn concept geen user input heeft werk ik met een `interval`. Deze `inter
 ## De interval
 Ik gebruik niet de standaard javasceript `interval` maar de `d3.interval`. Dit doe ik omdat de `d3.interval` werkt met `animation frames`. Dit zorgt dus voor betere overall performance.
 
+**De oude interval**
+<details><summary>Details over de oude interval</summary>
+<p>
+
+#### Dit is mijn oude interval,
+gebruik gemaakt van de javascript `interval`
+```javascript
+function timeOut(data){
+	var yearDate = new Date().getFullYear();
+	var result = {ijzer: 0, hout: 0, brons: 0, aarde: 0, klei: 0, koper: 0, goud: 0};
+	var i = 0;
+	var intervalTimer = setInterval(function(){
+		i ++;
+		var year = i
+	
+		var testdit = counter(data[i], result)
+		if (i >= yearDate){
+			clearInterval(intervalTimer)
+			result = counter(data[i], result)
+			console.log("result: ", result)
+			console.log("Year: ", year)
+		}
+	}, 1);
+}
+```
+</p>
+</details>
+
+### De huidige d3.interval
+
 ```javascript
 function intervalFunc(allYears) {
         // De variabele die ik gebruik in de functie
@@ -140,3 +170,6 @@ function updateYear(activeYear) {
       counterDiv.html((activeYear));
 }
 ```
+
+# Thats it! Mijn update patern
+Als je naar de link gaat kun je nu de visualisatie bekijken.
